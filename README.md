@@ -1,0 +1,2 @@
+### Laboratório de Progrmação ###
+Este projeto tem como objetivo desenvolver um quadro de Kanban para a visualização de processos baseados em "pipelines", na linguagem C, utilizando listas ligadas em memória para manter os dados das tarefas e das pessoas, dado que as relações entre estas devem ser mantidas com novas listas ligadas de apontadores e para ser possível a passagem de tarefas entre as várias listas.
